@@ -1,0 +1,36 @@
+{
+  "current_skill_coverage": {
+    "target_user": "医护人员",
+    "covered_workflow": [
+      "专科事实账本与时间线",
+      "非处方护理计划框架",
+      "评估与再评估记录",
+      "患者教育与teach-back",
+      "随访问题闭环队列",
+      "转介/交接草稿与回读"
+    ],
+    "outputs": [
+      "脱敏专科护理支持包",
+      "人工审核/签核清单",
+      "待核实与未闭环队列"
+    ],
+    "safety_boundary": "不诊断、不分诊、不改医嘱或剂量、不替专科团队决定、不要求真实患者数据"
+  },
+  "uncovered_needs": {
+    "should_add_to_current_skill": [],
+    "intentionally_out_of_scope": [
+      "诊断、治疗选择、医嘱/剂量/频次修改",
+      "自动分诊、升级或转介决定",
+      "真实患者身份数据、自动发送消息或写入机构系统",
+      "替代机构协议、电子病历和合资格人员签核"
+    ],
+    "possible_future_topics": []
+  },
+  "new_candidate_skills": [],
+  "merge_recommendations": [],
+  "split_recommendations": [],
+  "hermes_decision": {
+    "decision": "accept-current-only",
+    "rationale": "当前 Skill 覆盖队列指定的专科护理计划、评估、教育、随访和转介交接融合工作流；未发现需要拆分或新增的独立主题。"
+  }
+}
